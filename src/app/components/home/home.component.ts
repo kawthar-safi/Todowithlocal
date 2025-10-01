@@ -90,8 +90,8 @@ export class HomeComponent {
     });
   }
   deleteTask(id: number) {
-    this.taskService.deleteTask(id).subscribe(() => {
-      this.tasks = this.tasks.filter((task) => task.id !== id);
+    this.taskService.deleteTask(id).subscribe((tasks) => {
+      this.tasks = tasks;
     });
   }
 }

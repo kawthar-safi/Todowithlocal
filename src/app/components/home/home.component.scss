@@ -111,7 +111,8 @@
   border-top: 6px solid #fb8500;
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
 }
-.task-list {
+.task-list,
+.task-listforcompleted {
   list-style: none;
   padding: 0;
   margin: 20px 0;
@@ -132,17 +133,35 @@
   font-size: 1rem;
   transition: 0.3s;
   height: fit-content;
+
+  font-weight: 500;
+}
+.task-listforcompleted li {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 16px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid #f77f00;
+  font-size: 1rem;
+  transition: 0.3s;
+  height: fit-content;
   text-decoration: line-through;
   color: gray;
   font-weight: 500;
 }
-
 .task-list li span {
   flex: 1;
   word-break: break-word;
   white-space: normal;
 }
-
+.task-listforcompleted li span {
+  flex: 1;
+  word-break: break-word;
+  white-space: normal;
+}
 .task-list .actions {
   display: flex;
   align-items: center;
